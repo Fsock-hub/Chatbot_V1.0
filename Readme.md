@@ -5,4 +5,5 @@ Features:
 - Timer
 - Password generator
 - Tasks
-- Network analyzer
+- Network checker
+  
