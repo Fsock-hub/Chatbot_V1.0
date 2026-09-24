@@ -1,9 +1,9 @@
-# ChatBot V1.0
+# Python multi-tool
 
 Features:
 - Calculator
 - Timer
 - Password generator
-- Tasks
+- Task manager 
 - Network checker
-  
+- Other
